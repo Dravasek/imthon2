@@ -1,0 +1,39 @@
+.bg-div{
+    display: flex;
+    justify-content: space-around;
+        background-image: url(../img/8d77a05aae0b5a86186ed1ee3cd1a093fd90802f.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bg-left{
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+   
+    justify-content: center;
+}
+
+.bg-text{
+    color: white;
+font-weight: 700;
+font-size: 36px;
+line-height: 120%;
+letter-spacing: 0px;
+width: 500px;
+
+}
+
+
+
+
+.bg-btn{
+    background-color: #DE2E54CC;
+    color: white;
+    text-align: center;
+    width: 189px;
+    height: 47px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+}

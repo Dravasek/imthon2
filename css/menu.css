@@ -1,0 +1,48 @@
+.menu-stars{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-text{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 128px  ;
+}
+
+a{
+    color: black;
+    width: 1440;
+    height: 97.93565368652344;
+    opacity: 1;
+    padding: 24px;
+    font-size: 20px;
+    &:hover{
+        color: #DE2E54;
+        transition: 250ms all ease;
+        font-size: 20px;
+
+    }
+}
+
+.menu-png{
+    margin: 20px 0;
+
+}
+
+.menu-btn{
+    border: #DE2E54 2px solid;
+    border-radius: 10px;
+    color: #DE2E54;
+    width: 189px;
+    height: 47px;
+    background-color: white;
+    font-size: 20px;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 150%;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+}
